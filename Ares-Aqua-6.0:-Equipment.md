@@ -1,0 +1,9 @@
+- 2 x nRF52832 Nordic Thingy:52 (mobile node)
+- 4 x nRF52840 particle argon (static node)
+- 12 x iBeacon
+- nRF52840 USB dongle (base node)
+- PC with python installed
+- 2x Micro usb cables (for power to j link and static node/mobile node)
+- J-link segger debugger (for programming)
+- Lithium 3V cr2477n button cell batteries (iBeacon)
+- GP South
