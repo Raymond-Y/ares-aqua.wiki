@@ -65,7 +65,7 @@ The thingy52 will also scan for advertisements with a 100ms interval and a 100ms
 The network topology used is mainly a bluetooth mesh network which contains the base, the static nodes and the mobile nodes. This mesh network is used such that no matter the location of the mobile nodes and the base, the base will always be able to receive data from the mobile nodes. The static nodes are placed in positions such that the mobile will always be able to transfer to at least one static node. The static nodes are placed such that they will always be able to reach at least one other static node. The Base should be positioned so as to always be able to reach at least one static node. 
 When the static nodes receive sensor readings from the mobile nodes, if this particular static node is directly connected to the base, it will pass the readings to the base. Otherwise, it will continue to transfer the readings to other static nodes via bluetooth mesh until it reaches the static node with the connection to the base. 
 
-### _Mobile to Mesh Messaging Protocol_
+## _Mobile to Mesh Messaging Protocol_
 
 Data size will depend on the number of beacon advertisements successfully delivered to the mobile node. In the example below, there will be 4 sets of beacon ID and beacon RSSI values and a data size of 8 bytes.
 
@@ -97,7 +97,7 @@ beacon ID | beacon RSSI | … | accel x | accel y | accel z | heading informatio
 </body>
 </html>
 
-### Base to Mesh Messaging Protocol
+## Base to Mesh Messaging Protocol
 
 <html>
 <body>
@@ -113,13 +113,13 @@ preamble | sender ID | receiver ID | proximity warning (ON - 0x01 or OFF - 0x00)
 
 Information passed from the base to the python processing program will be in JSON format as outlined in the message protocol diagram below. 
 
-### _Top View Messaging Protocol_
+## _Top View Messaging Protocol_
 
 The below diagram shows the overview of how messages will and data will be transmitted across the network
 
 ![top_view_messaging_topology](https://github.com/Raymond-Y/ares-aqua/blob/ac04af0e5a12d92fc89eb66e62e7661cd0f1c5c9/milestone/diagrams/top_view_messaging_topology.png)
 
-### _Base to PC (JSON Format)_
+## _Base to PC (JSON Format)_
 
 Output format : ‘{“Device_ID”: “Device_ID_val”, [Data] }’
 * Device_Id_val -> indicates value of device
