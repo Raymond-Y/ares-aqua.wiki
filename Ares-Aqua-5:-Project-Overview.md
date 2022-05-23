@@ -129,3 +129,46 @@ Output format : ‘{“Device_ID”: “Device_ID_val”, [Data] }’
 * [Data] – Varies depending if it is a iBeacon/Static Node or a mobile node
   * For ibeacons/Static nodes,  data format : ‘ “rssi”: “rssi_val” ’
   * For mobile nodes, data format: ‘ “xaccel”: “xaccel_val”, “yaccel”: “yaccel_val”, “zaccel”: “zaccel_val”, “heading”: “heading_val” ’  
+
+# Ares-Aqua-5.6: Algorithm Schemes
+
+## Multilateration and Least Squares Approximation
+Multilateration and least squares equation used to determine position of mobile node based on rssi data
+* Originally -> set error to 0
+
+![Multilateration_img_1](https://github.com/Raymond-Y/ares-aqua/blob/ac04af0e5a12d92fc89eb66e62e7661cd0f1c5c9/milestone/diagrams/Multilateration_img_1.JPG)
+
+* Rearrange equation to linear format
+
+![Multilateration_img_2](https://github.com/Raymond-Y/ares-aqua/blob/ac04af0e5a12d92fc89eb66e62e7661cd0f1c5c9/milestone/diagrams/Multilateration_img_2.JPG)
+
+* Form system of equations 
+
+![Multilateration_img_3](https://github.com/Raymond-Y/ares-aqua/blob/ac04af0e5a12d92fc89eb66e62e7661cd0f1c5c9/milestone/diagrams/Multilateration_img_3.JPG)
+
+* In these equations, k will be 16 as there are 12 ibeacons and 4 static nodes
+* 1-12 are for ibeacons and 13-16 for static nodes
+* The x/y values are the x/y coordinate values of the locations of the ibeacons/static nodes
+* x0/y0 is the estimated x/y coordinate location of the mobile node
+* ‘r’ - are the RSSI values received from the ibeacons/static nodes
+* Then use least square equations to solve it
+
+![Multilateration_img_4](https://github.com/Raymond-Y/ares-aqua/blob/ac04af0e5a12d92fc89eb66e62e7661cd0f1c5c9/milestone/diagrams/Multilateration_img_4.JPG)
+
+* Info referenced from CSSE4011_lec6
+
+## K-Nearest Neighbour (KNN)
+
+* KNN will be used to improve the accuracy of localisation using RSSI values
+
+* Inputs required:
+  * RSSI training data
+  * Distance metric for distances between data points
+  * K value -> number of nearest neighbours
+* Steps to execute KNN
+  * Obtain new data point
+  * Find the distances between new data point and all the previous training data points
+  * Find and rank the top/closest k nearest neighbours
+  * Majority vote
+* Info referenced from CSSE4011_lec7
+
