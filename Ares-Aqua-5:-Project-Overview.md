@@ -167,8 +167,23 @@ Multilateration and least squares equation used to determine position of mobile 
   * K value -> number of nearest neighbours
 * Steps to execute KNN
   * Obtain new data point
-  * Find the distances between new data point and all the previous training data points
+  * Find the distances between new data point and all t## he previous training data points
   * Find and rank the top/closest k nearest neighbours
   * Majority vote
 * Info referenced from CSSE4011_lec7
 
+## Kalman Filter
+
+### Predict Step
+
+![predict_step](https://github.com/Raymond-Y/ares-aqua/blob/06f393811e7c673d79cd7a428bbb702f05f9ec7b/milestone/diagrams/predict_step.png)
+
+* The first step is the predict step, which produces an estimate of the current system state using `Fk(the state-transition matrix)`, `Xk(the relevant system state variables)` and `wk(the process noise)`
+* `Bk(the control-input model)` and `Uk(the controlling input)` are optional additional factors that are sometimes included in the estimation
+
+### Update Step
+
+![update_step](https://github.com/Raymond-Y/ares-aqua/blob/06f393811e7c673d79cd7a428bbb702f05f9ec7b/milestone/diagrams/update_step.png)
+
+* The second step is the update step, which occurs after the next measurement occurs. Here, the initial estimate is updated while factoring in `Hk(the observation model which maps the state to measurements)` and `Vk(the observation noise)`
+* The Blending factor K, which indicates how accurate we believe the measurements and predictions are, is also used to create a better weighted estimate
