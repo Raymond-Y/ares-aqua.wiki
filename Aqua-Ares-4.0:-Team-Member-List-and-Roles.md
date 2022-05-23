@@ -5,3 +5,6 @@ In this project, Raymond will be responsible for handling the python processing 
 Team Member 2: Zak Burke - 45895140
 
 Zak is responsible for programming the static, mobile and base nodes using BLE mesh. This mesh will allow the mobile node sensor readings to be transferred to the base no matter where the base is located within the building. Zak will also be implementing the IMU sensor unit which will measure speed and heading information and transmit this back to the base node for greater accuracy. Finally, Zak will be analysing the data sent back after processing to alert users when they are too close to each other for social distancing purposes.
+
+Teamphoto:
+![](https://github.com/Raymond-Y/ares-aqua/blob/main/milestone/diagrams/team_photo_1.JPG)
