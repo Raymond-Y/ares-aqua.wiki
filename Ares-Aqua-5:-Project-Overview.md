@@ -1,7 +1,7 @@
 # Ares-Aqua-5.1: Project Scenario and Description
 In this project, up to two users will be holding a mobile node (thingy52) and walking around a section of the GP south building (UQ building 78). Beacons that advertise in intervals of 100ms will be placed around level 2 of the building with static nodes being placed in the hallway so as to always have a connection with a base node while being inside in a room.
 
-ADD GP SOUTH BUILDING IMAGE
+![static_mobile_node_placement](https://github.com/Raymond-Y/ares-aqua/blob/c228b1be5c7c67ce031251e0747aad8b00ad23d9/milestone/diagrams/static_mobile_node_placement.png)
 
 This project requires practical 2 to be extended to allow tracking of the 2 users within the 2nd level of the GP south building (building 78). In accordance with recommended Queensland health guidelines, when users are too close together, users must be warned. Exceptions for these warnings must be implemented, in cases such as when the two users are from the same household.
 
