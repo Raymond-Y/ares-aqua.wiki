@@ -2,7 +2,7 @@
 ## Major Progress with BLE mesh
 * Communication between static/base nodes to mobile node works 
 * Devices are properly provisioned with passkeys using the nrf mesh mobile application
-** Passkeys are automatically created and are printed to serial (once device is a part of the mesh, provisioning is no longer required)
+  * Passkeys are automatically created and are printed to serial (once device is a part of the mesh, provisioning is no longer required)
 ### TODO
 * Communicate backwards between mobile to base nodes
 * set up multiple mobile nodes
