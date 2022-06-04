@@ -30,9 +30,9 @@
  Finished Wiki Page
 
 # TODO: Embedded
-* communicate between mobile to base _3/06/2022_
+* ~~communicate between mobile to base~~ _3/06/2022_
 * communicate between base to mobile
 * set up multiple mobile nodes
 * test communication with multiple static nodes
-* read advertisement data from beacons (outside of mesh network) _4/06/2022_
+* ~~read advertisement data from beacons (outside of mesh network)~~ _4/06/2022_
 * print formatted data to serial on base node for PC software analysis
