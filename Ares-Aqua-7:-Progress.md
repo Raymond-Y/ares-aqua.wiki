@@ -5,7 +5,7 @@
   * `bt_mesh_suspend()` and `bt_mesh_resume()` do not like being called continuously and it takes time for them to finish
     * huge delay (1500ms) required after publishing data and before calling `bt_mesh_suspend()` as getting internal errors otherwise
     * might scan for a longer duration and get the average but then real-time tracking effectiveness is reduced
-* a part from above, reading advertisements is working well
+* apart from above, reading advertisements is working well
 
 # 4/06/2022
 ## Mobile node is now able to read rssi data from iBeacons (outside of mesh network)
