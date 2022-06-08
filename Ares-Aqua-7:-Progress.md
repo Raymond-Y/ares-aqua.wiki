@@ -1,3 +1,12 @@
+# 8/06/2022
+* two mobile nodes can now simultaneously communicate with single base station
+  * receive warnings when both mobile nodes are close to the base as messages are rebounding off each other and the base is trying to analyse the same 
+    message many many times (doesnt effect data but might be making everything slower?)
+* reduced size of mobile packet so can transmit faster now
+
+* TODO
+  * test if two mobile nodes can communicate through the static relays to the base without errors
+
 # 7/06/2022
 * static nodes can now communicate rssi data to nearby mobile nodes
   * TTL of packet is 1, so that the mobile nodes only receive the packet if they are directly in range of static nodes
@@ -46,7 +55,7 @@
 # TODO: Embedded
 * ~~communicate between mobile to base~~ _3/06/2022_
 * communicate between base to mobile
-* set up multiple mobile nodes
+* ~~set up multiple mobile nodes~~ _8/06/2022_
 * ~~test communication with multiple static nodes~~ _7/06/2022
 * ~~read advertisement data from beacons (outside of mesh network)~~ _4/06/2022_
-* print formatted data to serial on base node for PC software analysis
+* ~~print formatted data to serial on base node for PC software analysis~~ 7/06/2022
