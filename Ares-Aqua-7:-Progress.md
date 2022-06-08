@@ -10,7 +10,9 @@
 * static nodes can now communicate rssi data to nearby mobile nodes
   * TTL of packet is 1, so that the mobile nodes only receive the packet if they are directly in range of static nodes
 * began testing at building GP south (setting up exact node locations and beginning to receive training data)
-
+* plot positions of ibeacons/statics nodes on the python map plot and start initial localisation tests
+# 6/06/2022
+* Python calculates position of mobile using variable number (3-5) rssi values
 # 5/06/2022
 * tweaked communication between mobile to base
   * mobile now transmits one large packet instead of a few small packets
@@ -19,7 +21,7 @@
     * huge delay (1500ms) required after publishing data and before calling `bt_mesh_suspend()` as getting internal errors otherwise
     * might scan for a longer duration and get the average but then real-time tracking effectiveness is reduced
 * apart from above, reading advertisements is working well
-
+* Python adjusted to interpret messages from base
 # 4/06/2022
 * Mobile node is now able to read rssi data from iBeacons (outside of mesh network)
   * mesh network and scan functionality both use same advertising method
@@ -35,6 +37,7 @@
   * Should be able to easily communicate between base and mobile (same idea)
   * Zero losses when mobile communicates RSSI data directly to base node every 100ms
 * build options for mobile node and relay node IDs
+* Adjust python gui to show building layout and multiple positions on layout 
 * TODO
   * ~~Need to test if static node relays data properly when communicating with lots of data~~ _7/06/2022_
 
