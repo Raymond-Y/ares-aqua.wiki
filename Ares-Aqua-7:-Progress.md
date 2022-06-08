@@ -24,21 +24,19 @@
 * Mobile node is now able to read rssi data from iBeacons (outside of mesh network)
   * mesh network and scan functionality both use same advertising method
     * have to disable mesh on mobile to scan iBeacon rssi data then re-enable mesh to transmit data back to base node
-    * receiving some errors on mobile side when transmitting data but base node still receives correct rssi data\
-* TODO: Checklist
+    * receiving some errors on mobile side when transmitting data but base node still receives correct rssi data
+* TODO
   * ~~test transmitting at faster rate from mobile to base~~ 7/06/2022
   * ~~increase number of bytes per mesh packet (might increase efficiency)~~ 7/06/2022
-  * ~~read advertisement data from beacons (outside of mesh network)~~
+  * ~~read advertisement data from beacons (outside of mesh network)~~ _4/06/2022_
 
 # 3/06/2022
 * Mobile Transmits properly formatted RSSI data (faked) to base node
   * Should be able to easily communicate between base and mobile (same idea)
   * Zero losses when mobile communicates RSSI data directly to base node every 100ms
 * build options for mobile node and relay node IDs
-
-### TODO: Checklist
-* ~~communicate between mobile to base~~ 
-  * Need to test if static node relays data properly when communicating with lots of data
+* TODO
+  * ~~Need to test if static node relays data properly when communicating with lots of data~~ _7/06/2022_
 
 
 # 01/06/2022
