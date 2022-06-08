@@ -3,7 +3,6 @@
   * receive warnings when both mobile nodes are close to the base as messages are rebounding off each other and the base is trying to analyse the same 
     message many many times (doesnt effect data but might be making everything slower?)
 * reduced size of mobile packet so can transmit faster now
-
 * TODO
   * test if two mobile nodes can communicate through the static relays to the base without errors
 
