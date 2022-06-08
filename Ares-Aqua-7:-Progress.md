@@ -4,7 +4,7 @@
     message many many times (doesnt effect data but might be making everything slower?)
 * reduced size of mobile packet so can transmit faster now
 * TODO
-  * test if two mobile nodes can communicate through the static relays to the base without errors
+  * ~~test if two mobile nodes can communicate through the static relays to the base without errors~~ _8/06/2022_
 
 # 7/06/2022
 * static nodes can now communicate rssi data to nearby mobile nodes
